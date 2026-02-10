@@ -1,0 +1,5 @@
+{
+  "name": "PharmaLocate - 藥品儲位查詢系統",
+  "description": "A modern, responsive web application for managing and querying drug storage locations via Excel upload. Features instant search by hospital code or drug name.",
+  "requestFramePermissions": []
+}
